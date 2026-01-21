@@ -2,6 +2,14 @@
 
 Lightweight macOS menu bar system monitor. Pure C with minimal Objective-C for UI.
 
+## Preview
+
+![sysmon-macos menu bar](assets/preview.png)
+
+```
+CPU 12% | RAM 36.0G | SSD 456G | ↓58 KB/s ↑20 KB/s
+```
+
 ## Features
 
 - CPU usage
