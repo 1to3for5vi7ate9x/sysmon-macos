@@ -8,10 +8,18 @@ Lightweight macOS menu bar system monitor. Pure C with minimal Objective-C for U
 
 ## Features
 
-- CPU usage
-- RAM usage
-- SSD usage
-- Network ingress/egress (MB/s)
+- **CPU** - Usage percentage with color bar
+- **RAM** - Used memory in GB with color bar
+- **SSD** - Used storage in GB with color bar
+- **Network** - Ingress/egress rates (KB/s or MB/s)
+
+### Color Coding
+
+| Color  | Usage    |
+|--------|----------|
+| Green  | < 50%    |
+| Orange | 50 - 80% |
+| Red    | > 80%    |
 
 ## Build
 
@@ -25,7 +33,20 @@ make
 ./sysmon-macos
 ```
 
-The stats appear in your menu bar. Right-click to quit.
+Right-click to quit.
+
+## Install
+
+```bash
+# Copy binary to /usr/local/bin
+sudo cp sysmon-macos /usr/local/bin/
+
+# Copy launch agent for auto-start
+cp com.sysmon-macos.app.plist ~/Library/LaunchAgents/
+
+# Enable auto-start
+launchctl load ~/Library/LaunchAgents/com.sysmon-macos.app.plist
+```
 
 ## Dependencies
 
@@ -41,4 +62,4 @@ sysmon-macos/
 └── Makefile
 ```
 
-Binary size: ~54KB
+Binary size: ~55KB
