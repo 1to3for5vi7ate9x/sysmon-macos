@@ -38,15 +38,14 @@ Right-click to quit.
 ## Install
 
 ```bash
-# Copy binary to /usr/local/bin
-sudo cp sysmon-macos /usr/local/bin/
-
-# Copy launch agent for auto-start
+# Copy launch agent for auto-start (edit path in plist if needed)
 cp com.sysmon-macos.app.plist ~/Library/LaunchAgents/
 
 # Enable auto-start
 launchctl load ~/Library/LaunchAgents/com.sysmon-macos.app.plist
 ```
+
+> **Note:** Edit the path in the plist file to match your binary location.
 
 ## Dependencies
 

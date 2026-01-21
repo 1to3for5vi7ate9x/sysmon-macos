@@ -6,7 +6,7 @@
     <string>com.sysmon-macos.app</string>
     <key>ProgramArguments</key>
     <array>
-        <string>/usr/local/bin/sysmon-macos</string>
+        <string>/Users/ankitchoudhary/Documents/C_projects/sysmon-macos/sysmon-macos</string>
     </array>
     <key>RunAtLoad</key>
     <true/>
