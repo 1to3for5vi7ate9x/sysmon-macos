@@ -1,0 +1,6 @@
+# Build artifacts
+*.o
+sysmon-macos
+
+# macOS
+.DS_Store
