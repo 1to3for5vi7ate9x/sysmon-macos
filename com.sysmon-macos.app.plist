@@ -12,5 +12,19 @@
     <true/>
     <key>KeepAlive</key>
     <true/>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>LowPriorityBackgroundIO</key>
+    <true/>
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>MemoryLock</key>
+        <integer>104857600</integer>
+    </dict>
+    <key>HardResourceLimits</key>
+    <dict>
+        <key>MemoryLock</key>
+        <integer>157286400</integer>
+    </dict>
 </dict>
 </plist>
